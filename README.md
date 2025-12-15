@@ -1,13 +1,34 @@
-# Walmart Data Analysis: End-to-End SQL + Python Project 
+# Walmart Sales Analysis using Python & PostgreSQL
 
 ## Project Overview
 
 ![Project Pipeline](https://github.com/najirh/Walmart_SQL_Python/blob/main/walmart_project-piplelines.png)
 
 
-This project is an end-to-end data analysis solution designed to extract critical business insights from Walmart sales data. We utilize Python for data processing and analysis, SQL for advanced querying, and structured problem-solving techniques to solve key business questions. The project is ideal for data analysts looking to develop skills in data manipulation, SQL querying, and data pipeline creation.
+This project is an end-to-end data analysis solution designed to extract critical business insights from Walmart sales data. I utilize Python for data processing and analysis, SQL for advanced querying, and structured problem-solving techniques to solve key business questions. The project is ideal for data analysts looking to develop skills in data manipulation, SQL querying, and data pipeline creation.
 
 ---
+
+## Tools Used
+- Kaggle Api
+- Python (Pandas, SQLAlchemy)
+- PostgreSQL
+- VS Code
+
+## Key Questions Answered
+- Busiest day for each branch
+- Top-performing product categories
+- Profit by category
+- Sales by time of day
+ ## Data Source
+Kaggle Walmart Sales Dataset
+
+## What I Learned
+- Data cleaning with Pandas
+- Loading data into PostgreSQL
+- Writing SQL queries with window functions
+- Business-focused data analysis
+
 
 ## Project Steps
 
@@ -31,6 +52,8 @@ This project is an end-to-end data analysis solution designed to extract critica
      ```bash
      pip install pandas numpy sqlalchemy mysql-connector-python psycopg2
      ```
+     <img width="1366" height="768" alt="Screenshot 2025-12-15 103658" src="https://github.com/user-attachments/assets/bd21fd25-d2ce-46e8-aa95-0d686ac310ed" />
+
    - **Loading Data**: Read the data into a Pandas DataFrame for initial analysis and transformations.
 
 ### 5. Explore the Data
@@ -43,15 +66,21 @@ This project is an end-to-end data analysis solution designed to extract critica
    - **Fix Data Types**: Ensure all columns have consistent data types (e.g., dates as `datetime`, prices as `float`).
    - **Currency Formatting**: Use `.replace()` to handle and format currency values for analysis.
    - **Validation**: Check for any remaining inconsistencies and verify the cleaned data.
+<img width="1366" height="768" alt="Screenshot 2025-12-15 103609" src="https://github.com/user-attachments/assets/d192fe19-2e97-4ddf-9fb4-384a5db14641" />
+<img width="1366" height="768" alt="Screenshot 2025-12-15 103623" src="https://github.com/user-attachments/assets/7f5e66aa-d4e7-4165-b5ec-82fdf9af9aad" />
 
 ### 7. Feature Engineering
    - **Create New Columns**: Calculate the `Total Amount` for each transaction by multiplying `unit_price` by `quantity` and adding this as a new column.
    - **Enhance Dataset**: Adding this calculated field will streamline further SQL analysis and aggregation tasks.
 
+<img width="1366" height="768" alt="Screenshot 2025-12-15 103640" src="https://github.com/user-attachments/assets/df17d41a-1299-45d8-935a-7f761c312b6c" />
+
 ### 8. Load Data into MySQL and PostgreSQL
    - **Set Up Connections**: Connect to MySQL and PostgreSQL using `sqlalchemy` and load the cleaned data into each database.
    - **Table Creation**: Set up tables in both MySQL and PostgreSQL using Python SQLAlchemy to automate table creation and data insertion.
    - **Verification**: Run initial SQL queries to confirm that the data has been loaded accurately.
+     
+<img width="1366" height="768" alt="Screenshot 2025-12-15 104235" src="https://github.com/user-attachments/assets/381f296b-81d1-45d3-b6dc-81ce779646d9" />
 
 ### 9. SQL Analysis: Complex Queries and Business Problem Solving
    - **Business Problem-Solving**: Write and execute complex SQL queries to answer critical business questions, such as:
@@ -61,6 +90,9 @@ This project is an end-to-end data analysis solution designed to extract critica
      - Analyzing peak sales periods and customer buying patterns.
      - Profit margin analysis by branch and category.
    - **Documentation**: Keep clear notes of each query's objective, approach, and results.
+     
+<img width="1366" height="768" alt="Screenshot 2025-12-15 103357" src="https://github.com/user-attachments/assets/cc5ca56b-11db-4c38-92c2-f98ad84a9f15" />
+<img width="1366" height="768" alt="Screenshot 2025-12-15 103357" src="https://github.com/user-attachments/assets/27457d40-e609-46ea-a6fb-83017e722cfa" />
 
 ### 10. Project Publishing and Documentation
    - **Documentation**: Maintain well-structured documentation of the entire process in Markdown or a Jupyter Notebook.
